@@ -1,0 +1,6 @@
+title = "smqr-api gitleaks config"
+[extend]
+useDefault = true
+[allowlist]
+description = "Public SMQR conformance test key (published in the spec)"
+paths = ['''packages/smqr/test/test-vectors\.json''']
